@@ -112,7 +112,7 @@ A full-stack SaaS platform designed for service-based businesses such as clinics
 **Project Status:** Development / Deployment in progress.
 
 🔗 **Live Demo:** Coming Soon  
-💻 **Source Code:** [GitHub Repository](YOUR_REPOSITORY_LINK)
+💻 **Source Code:** [GitHub Repository](https://github.com/Hamzamehmood78/serviceflow-saas)
 
 ### 🤝 Let's Connect
 
