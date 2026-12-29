@@ -84,6 +84,36 @@ A full-stack e-commerce application built using the MERN stack, featuring a cust
 
 ---
 
+### 🚀 ServiceFlow – Multi-Tenant Appointment Booking & CRM SaaS
+
+A full-stack SaaS platform designed for service-based businesses such as clinics, salons, gyms, and academies.
+
+**Key Features:**
+- Multi-tenant architecture with strict business data isolation.
+- Online appointment booking without customer registration.
+- Interactive appointment calendar and staff management.
+- Customer management and booking history.
+- Invoice generation, partial payments, and refunds.
+- Stripe Checkout integration with secure webhooks.
+- Role-based access control (Owner, Receptionist, Staff).
+- Revenue reports, CSV exports, and audit logs.
+- Automated email notifications.
+
+**Tech Stack:**
+- **Frontend:** React, Vite, Tailwind CSS, React Router, Recharts
+- **Backend:** Node.js, Express.js, Mongoose
+- **Database:** MongoDB Atlas
+- **Authentication:** JWT, HTTP-only Cookies, bcrypt
+- **Payments:** Stripe
+- **Email:** Brevo
+- **Storage:** Cloudinary
+- **Testing:** Node.js Test Runner, Supertest
+
+**Project Status:** Development / Deployment in progress.
+
+🔗 **Live Demo:** Coming Soon  
+💻 **Source Code:** [GitHub Repository](YOUR_REPOSITORY_LINK)
+
 ### 🤝 Let's Connect
 
 I'm open to freelance web development projects, collaborations, and opportunities to build useful digital products.
